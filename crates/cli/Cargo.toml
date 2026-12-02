@@ -1,0 +1,16 @@
+[package]
+name = "regscan-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "regscan"
+path = "src/main.rs"
+
+[dependencies]
+domain.workspace = true
+engine.workspace = true
+scan.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+store.workspace = true
